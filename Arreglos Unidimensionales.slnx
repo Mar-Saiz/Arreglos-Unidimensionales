@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="InversionArreglo/InversionArreglo.csproj" />
+  <Project Path="Temperaturas/Temperaturas.csproj" />
+  <Project Path="VentasDiarias/VentasDiarias.csproj" />
+</Solution>
